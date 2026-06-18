@@ -1,0 +1,22 @@
+{
+  "scan_directories": [
+    "F:/凡伟豪/2026/6-17/学校宣传片/视/拍摄素材/外景",
+    "F:/凡伟豪/2026/6-17/学校宣传片/视/拍摄素材/运动"
+  ],
+  "frame_interval_sec": 5,
+  "max_frames_per_video": 20,
+  "confidence_threshold": 0.3,
+  "dedup_threshold": 8,
+  "organize_mode": "preview",
+  "organize_rules": [
+    "category",
+    "resolution",
+    "duration"
+  ],
+  "cloud_api": {
+    "enabled": false,
+    "provider": "openai",
+    "api_key": ""
+  },
+  "language": "zh"
+}
